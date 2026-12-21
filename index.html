@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bingoo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       DAY 1-2 STARTER
+       This file is only the SKELETON: the shape of the page.
+       All the game thinking lives in game.js.
+       Read the comments in game.js before you run it.
+       ============================================================ -->
+
+  <header class="fiesta-header">
+    <div class="bunting" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <h1>BINGO<span>O</span></h1>
+    <p class="tagline">Mark a number. Beat the challenge. Beat the crowd.</p>
+  </header>
+
+  <main class="board-area">
+
+    <!-- The called-number display. game.js fills this in. -->
+    <section class="caller">
+      <p class="caller-label">Now calling</p>
+      <div id="called-number" class="called-number">--</div>
+      <button id="call-btn" class="btn-call">CALL NUMBER</button>
+      <p id="status" class="status">Press CALL NUMBER to start.</p>
+      <p id="score" class="score">Score: 0</p>
+    </section>
+
+    <!-- The 4x4 board. Empty on purpose.
+         game.js builds the 16 cells so you learn how to generate DOM. -->
+    <section class="board-wrap">
+      <div id="board" class="board" aria-label="Bingo board"></div>
+    </section>
+
+    <section class="board-wrap bot-wrap">
+  <p class="bot-label">BOT</p>
+  <div id="bot-board" class="board"></div>
+</section>
+
+
+  </main>
+
+  <div id="challenge" class="overlay hidden">
+  <div class="modal">
+    <p class="modal-label">CHALLENGE</p>
+    <p id="question" class="question">7 + 8 = ?</p>
+    <input id="answer" class="answer-input" type="text" inputmode="numeric" autocomplete="off">
+    <div class="timer-bar"><div id="timer-fill" class="timer-fill"></div></div>
+    <p id="timer-text" class="timer-text">10s</p>
+  </div>
+</div>
+
+<div id="results" class="overlay hidden">
+  <div class="modal">
+    <p class="modal-label">GAME OVER</p>
+    <p id="result-title" class="question">You win!</p>
+    <p id="result-score" class="result-score"></p>
+    <button id="play-again" class="btn-call">PLAY AGAIN</button>
+  </div>
+</div>
+
+
+
+  <footer class="fiesta-footer">
+    <p>Built by me. One day at a time.</p>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
